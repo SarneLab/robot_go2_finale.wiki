@@ -1,6 +1,6 @@
 <div dir="rtl" align="right">
 
-# ברוכים הבאים לוויקי של robot_go2_finale!
+# ברוכים הבאים לוויקי של Go2 gait walking experiment- code& computer learning model!
 
 ## על הפרויקט
 
