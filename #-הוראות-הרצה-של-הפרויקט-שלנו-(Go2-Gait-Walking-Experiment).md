@@ -52,26 +52,21 @@ cd robot_go2_finale/code
 
 ## פרוטוקול הרצה מלא (שלב אחרי שלב)
 
-מצרפות סרטוני הסבר על ההתחברות, מיקום השלט 
+**סרטוני הדגמה:**
 
-סרטון הדגמת התחברות:
-https://drive.google.com/file/d/1882c8o8yIchBOEzJ6e6FTwLBeLYKSFyK/view?usp=drive_link
-
-סרטון הדגמת הרצה:
-https://drive.google.com/file/d/15SFr0Lz8XmCI69kdQXTOU_B7qRcFe8gS/view?usp=drive_link
-https://drive.google.com/file/d/1XxkQRvFBqjVQD9DqSE5uT8iqP9mm-fa1/view?usp=drive_link
-
-סרטון הדגמת ריצה 1:
-https://drive.google.com/file/d/1MPKHFhmKBV72eK6rkTCUqIXZBVZQGMpU/view?usp=drive_link
-
-סרטון הדגמת ריצה 2:
-https://drive.google.com/file/d/1MK3otv1Yv3Gx7BfcIzPM8x1U5Zg2Tgje/view?usp=drive_link
+| סרטון | קישור |
+|---|---|
+| התחברות לרובוט | [צפייה](https://drive.google.com/file/d/1882c8o8yIchBOEzJ6e6FTwLBeLYKSFyK/view?usp=drive_link) |
+| הרצת הקוד (חלק 1) | [צפייה](https://drive.google.com/file/d/15SFr0Lz8XmCI69kdQXTOU_B7qRcFe8gS/view?usp=drive_link) |
+| הרצת הקוד (חלק 2) | [צפייה](https://drive.google.com/file/d/1XxkQRvFBqjVQD9DqSE5uT8iqP9mm-fa1/view?usp=drive_link) |
+| ריצה לדוגמה 1 | [צפייה](https://drive.google.com/file/d/1MPKHFhmKBV72eK6rkTCUqIXZBVZQGMpU/view?usp=drive_link) |
+| ריצה לדוגמה 2 | [צפייה](https://drive.google.com/file/d/1MK3otv1Yv3Gx7BfcIzPM8x1U5Zg2Tgje/view?usp=drive_link) |
 
 זהו הרצף המלא, מהתחברות לרובוט ועד סיום הניסוי:
 
 1. **התחברות לרובוט** — התחברו לרובוט (חוטית או אלחוטית) לפי הפרקים [חיבור ראשוני והרצת קוד על המחשב](<הוראות-הרצה-(נכתב-על-ידי-נדב-וניתאי)#חיבור-ראשוני-והרצת-קוד-על-המחשב>) ו[חיבור חוטי/אלחוטי למחשב הרובוט](<הוראות-הרצה-(נכתב-על-ידי-נדב-וניתאי)#חיבור-חוטיאלחוטי-למחשב-הרובוט>) במדריך הכללי, וודאו `ping` תקין לפני שממשיכים.
 
-2. **מיקום הנסיין/ת ושלט ה-UWB** — לפני שמריצים את הקוד, ודאו שהנבדק/ת עומד/ת בפוזיציה הרצויה: הרובוט במרחק של כמטר מהנבדק/ת, ושלט ה-UWB מונח על גוף הנבדק/ת בצדו הימני, בחלק העליון של הג'ינס/המכנסיים (אזור המותניים/הכיס העליון). מיקום לא נכון של השלט עלול לגרום לקריאות מרחק/זווית שגויות ולתנועה לא צפויה של הרובוט.
+2. **מיקום הנסיין/ת ושלט ה-UWB** — לפני שמריצים את הקוד, ודאו שהנבדק/ת עומד/ת **משמאל לרובוט**, במרחק של כמטר ממנו. שלט ה-UWB מונח על גוף הנבדק/ת **בצדו הימני** (הצד הפונה לרובוט), בחלק העליון של הג'ינס/המכנסיים (אזור המותניים/הכיס העליון). הבקר מתוכנן לכך שהאדם הולך משמאל לכלב, ומיקום אחר או מיקום לא נכון של השלט עלולים לגרום לקריאות מרחק/זווית שגויות ולתנועה לא צפויה של הרובוט.
 
 3. **הרצת התוכנית** — מתוך תיקיית `code/`, עם הרובוט דלוק, עומד, ונגיש ברשת:
 
@@ -110,7 +105,7 @@ https://drive.google.com/file/d/1MK3otv1Yv3Gx7BfcIzPM8x1U5Zg2Tgje/view?usp=drive
 human_speed_log_<YYYYMMDD_HHMMSS>.csv
 ```
 
-שמכיל את השדות השדות `timestamp, speed_mps, elapsed_seconds, total_distance_m`, שנדגמים בקצב של כ-10Hz, ובלוק סיכום (זמן התחלה/סיום, משך כולל, מרחק כולל) בסוף הקובץ עם סיום הריצה.
+שמכיל את השדות `timestamp, speed_mps, elapsed_seconds, total_distance_m`, שנדגמים בקצב של כ-10Hz, ובלוק סיכום (זמן התחלה/סיום, משך כולל, מרחק כולל) בסוף הקובץ עם סיום הריצה.
 
 ## פתרון בעיות נפוצות
 
