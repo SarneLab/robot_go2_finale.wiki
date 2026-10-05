@@ -1,6 +1,6 @@
 <div dir="rtl" align="right">
 
-# ברוכים הבאים לוויקי של Go2 gait walking experiment- code& computer learning model!
+# ברוכים הבאים לוויקי של Go2 Gait Walking Experiment: Control Code & Machine Learning Model!
 
 ## על הפרויקט
 
